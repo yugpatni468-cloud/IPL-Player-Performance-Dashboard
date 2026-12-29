@@ -1,0 +1,10 @@
+Import batting_summary.csv and bowling_summary.csv.
+Create measures in the respective tables:
+Total Runs = SUM(batting_summary[runs])
+Total Outs = SUM(batting_summary[outs])
+Batting Average = DIVIDE([Total Runs], [Total Outs])
+Total Balls = SUM(batting_summary[balls])
+Strike Rate = DIVIDE([Total Runs]*100, [Total Balls])
+Total Wickets = SUM(bowling_summary[wickets])
+Economy = DIVIDE(SUM(bowling_summary[runs_conceded])*6, SUM(bowling_summary[legal_balls]))
+Use distinct season and player dimension tables with one-to-many relationships to both summaries. Add cards, bar charts, and slicers. Save as PBIX in Power BI Desktop.
